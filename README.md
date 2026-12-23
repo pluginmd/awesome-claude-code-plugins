@@ -394,6 +394,7 @@ Community-maintained plugin marketplaces you can add to access additional plugin
 | Marketplace | Description | Install |
 |-------------|-------------|---------|
 | [ykdojo/claude-code-tips](https://github.com/ykdojo/claude-code-tips?tab=readme-ov-file#install-the-dx-plugin) | dx plugin: GitHub Actions analysis (`/gha`), conversation cloning (`/clone`, `/half-clone`), context handoffs (`/handoff`), Reddit fetching (`/reddit-fetch`) | `claude plugin marketplace add ykdojo/claude-code-tips` then `claude plugin install dx@ykdojo` |
+| [healthvietnam/healthvietnam.com](https://github.com/healthvietnam/healthvietnam.com) | `health-vietnam` plugin (`v1.2.0`) & Remote MCP (`https://healthvietnam.com/mcp`): 5 clinical/nutrition Agent Skills, 12 read-only MCP tools, 60 evidence-based clinical calculators, 52 health quizzes, and 134,700+ Vietnam medical facilities (educational reference only, Zero-PHI) | `claude plugin marketplace add healthvietnam/healthvietnam.com` then `claude plugin install health-vietnam@healthvietnam-skills` |
 
 
 ### Skills & Frameworks
