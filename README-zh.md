@@ -232,6 +232,7 @@
 
 ## 插件市场
 - [protonium](https://github.com/protonium-labs/protonium-marketplace) —— AI 智能体与效率工具。包含 **AxiomCore**：项目与日常事务管理智能体，提供强制化结构（编号目录、任务 ID、wiki 记忆）、计划 → 确认 → 执行工作流，支持敏捷或 WBS 方式创建项目.
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) —— 循证临床与预防医学技能市场（含 5 个 `SKILL.md` 技能、`.claude-plugin` 清单、60 个经过验证的临床医学计算器、52 套专科健康自测，以及零鉴权远程 Streamable HTTP MCP `https://healthvietnam.com/mcp`，提供 12 个只读工具；仅供教育参考，Zero-PHI）。安装方式：`/plugin marketplace add healthvietnam/healthvietnam.com`。
 
 ## 使用教程
 

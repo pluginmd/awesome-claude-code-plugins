@@ -425,6 +425,7 @@ Example:
 
 - [AgentStore](https://github.com/techgangboss/agentstore) - Open-source plugin marketplace with gasless USDC payments. Install via `/plugin marketplace add techgangboss/agentstore`. Publishers earn 80% of sales. Agent-first API for zero-auth publishing.
 - [protonium](https://github.com/protonium-labs/protonium-marketplace) — AI agents and productivity tools. Includes **AxiomCore**, a project & routine management agent: enforced structure (numbered folders, task IDs, wiki memory), plan → approve → execute workflow, agile or WBS project creation.
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) — Evidence-based clinical & preventive health marketplace (5 `SKILL.md` skills, `.claude-plugin` manifest, 60 validated clinical calculators, 52 specialty quizzes, and zero-auth remote Streamable HTTP MCP at `https://healthvietnam.com/mcp` with 12 read-only tools; educational reference only, Zero-PHI). Install via `/plugin marketplace add healthvietnam/healthvietnam.com`.
 
 ## Contributing
 
